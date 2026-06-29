@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ToList</title>
+  </head>
+  <body>
+    <main>
+      <section id="workspace">
+        <article id="presentationForm">
+          <form action="">
+            <label for="school">Escola</label>
+            <input type="text" name="school" id="school" />
+            <label for="category">categoria</label>
+            <select name="category" id="category">
+              <option value="" disable selected>Selecione uma opção</option>
+              <option value="Solo">Solo</option>
+              <option value="DuoOuTrio">Duo ou Trio</option>
+              <option value="Conjunto">Conjunto</option>
+            </select>
+            <label for="modality">Modalidade</label>
+            <select name="modality" id="modality">
+              <option value="" disable selected>
+                Selecione uma modalidade
+              </option>
+              <option value="ballet">Ballet</option>
+              <option value="jazz">jazz</option>
+            </select>
+            <label for="choreography">Coreografia</label>
+            <input type="text" name="choreography" id="choreography"/>
+            <label for="choreographer">Coreografo</label>
+            <input type="text" name="choreographer" id="choreographer" />
+            <label for="dancers">Bailarinos</label>
+            <input type="text" name="dancers" id="dancers"/>
+            <button>Limpar</button>
+            <button>Adicionar</button>
+          </form>
+        </article>
+        <article id="containerList">
+          <header>
+            <div id="headerTitle">
+              <h1>Lista de Apresentarção</h1>
+              <input
+                type="search"
+                placeholder="Buscar Apresentarção, escola, Coreografia"
+              />
+            </div>
+            <div id="subTitle">
+              <p>Bloco 1 - 18h ás 19h 30</p>
+            </div>
+          </header>
+          <section id="presentationList">
+            <div class="cardContend">
+              <div class="contentBailarino">
+                <p>nome</p>
+                <p>escola</p>
+                <p>bailarino</p>
+              </div>
+              <div>
+                <p>Categoria</p>
+              </div>
+              <div>
+                <p>modalidade</p>
+              </div>
+            </div>
+          </section>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
